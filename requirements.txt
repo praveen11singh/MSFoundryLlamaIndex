@@ -1,0 +1,8 @@
+llama-index
+llama-index-llms-azure-inference
+llama-index-embeddings-azure-inference
+azure-ai-projects
+azure-identity
+dotenv
+pytest
+pytest-cov
